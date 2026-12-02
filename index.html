@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Glass Finish Mobile Detailing | Mobile Car Detailing in Alpharetta and Johns Creek, GA</title>
-  <meta name="description" content="Premium mobile car detailing in Alpharetta, Johns Creek and Gwinnett County, GA. Full, Premium and Ultimate details from $100, done at your home or office. Book by text: (762) 543-1986.">
+  <meta name="description" content="Premium mobile car detailing in Alpharetta, Johns Creek and Gwinnett County, GA. Full, Premium and Ultimate details from $100, plus window tint, done at your home or office. Book by text: (762) 543-1986.">
   <link rel="canonical" href="https://welcometothenextlevel.github.io/glassfinish/">
   <meta name="theme-color" content="#07080A">
   <meta name="color-scheme" content="dark">
@@ -29,7 +29,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;500;600&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=IBM+Plex+Mono:wght@400;500&display=swap">
   <link rel="preload" as="image" href="assets/frames/wash/d/0001.webp" media="(min-width: 769px)">
   <link rel="preload" as="image" href="assets/frames/wash/m/0001.webp" media="(max-width: 768px)">
   <link rel="stylesheet" href="css/style.css">
@@ -45,7 +45,8 @@
     "@type": "AutoWash",
     "@id": "https://welcometothenextlevel.github.io/glassfinish/#business",
     "name": "Glass Finish Mobile Detailing",
-    "description": "Premium mobile car detailing at your home or office in Alpharetta, Johns Creek and Gwinnett County, Georgia.",
+    "alternateName": "Glass Finish Mobile Detail",
+    "description": "Premium mobile car detailing and window tint at your home or office in Alpharetta, Johns Creek and Gwinnett County, Georgia.",
     "url": "https://welcometothenextlevel.github.io/glassfinish/",
     "telephone": "+1-762-543-1986",
     "email": "masontill99@gmail.com",
@@ -58,14 +59,18 @@
       { "@type": "City", "name": "Johns Creek, GA" },
       { "@type": "AdministrativeArea", "name": "Gwinnett County, GA" }
     ],
-    "sameAs": ["https://www.instagram.com/glassfinishmd/"],
+    "sameAs": [
+      "https://www.instagram.com/glassfinishmd/",
+      "https://nextdoor.com/pages/glass-finish-mobile-detail-alpharetta-ga/"
+    ],
     "hasOfferCatalog": {
       "@type": "OfferCatalog",
       "name": "Mobile detailing packages",
       "itemListElement": [
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Full Detail" }, "priceSpecification": { "@type": "PriceSpecification", "minPrice": 100, "priceCurrency": "USD" } },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Premium Detail" }, "priceSpecification": { "@type": "PriceSpecification", "minPrice": 150, "priceCurrency": "USD" } },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Ultimate Detail" }, "priceSpecification": { "@type": "PriceSpecification", "minPrice": 200, "priceCurrency": "USD" } }
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Ultimate Detail" }, "priceSpecification": { "@type": "PriceSpecification", "minPrice": 200, "priceCurrency": "USD" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Window tint" } }
       ]
     }
   }
@@ -74,71 +79,89 @@
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
-  <!-- ============ NAVIGATION ============ -->
+  <!-- ================= NAV ================= -->
   <header class="nav" id="nav">
-    <div class="nav__inner">
-      <a class="nav__brand" href="#top" aria-label="Glass Finish Mobile Detailing, back to top">
-        <img src="assets/img/logo-nav.png" alt="" width="360" height="250">
-        <span class="nav__word">Glass Finish<small>Mobile Detailing</small></span>
-      </a>
-      <nav class="nav__links" aria-label="Main">
-        <a href="#services">Services</a>
-        <a href="#work">Work</a>
-        <a href="#book">Book</a>
-        <a class="btn btn--sm btn--primary" href="#book">Book now</a>
-      </nav>
-      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
-        <span></span><span></span>
-      </button>
+    <a class="nav__brand" href="#top" aria-label="Glass Finish Mobile Detailing, back to top">
+      <img src="assets/img/logo-nav.png" alt="" width="360" height="250">
+    </a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="#services"><i>01</i>Services</a>
+      <a href="#work"><i>02</i>Work</a>
+      <a href="#area"><i>03</i>Area</a>
+      <a href="#book"><i>04</i>Book</a>
+    </nav>
+    <div class="nav__end">
+      <a class="nav__tel" href="tel:+17625431986">(762) 543-1986</a>
+      <a class="btn btn--primary btn--sm" href="#book">Book now</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span></button>
     </div>
   </header>
 
   <div class="menu" id="menu" hidden>
     <nav class="menu__links" aria-label="Mobile">
-      <a href="#services"><span>01</span>Services</a>
-      <a href="#work"><span>02</span>Work</a>
-      <a href="#process"><span>03</span>How it works</a>
-      <a href="#book"><span>04</span>Book</a>
+      <a href="#services"><i>01</i>Services</a>
+      <a href="#work"><i>02</i>Work</a>
+      <a href="#process"><i>03</i>Process</a>
+      <a href="#area"><i>04</i>Area</a>
+      <a href="#faq"><i>05</i>Questions</a>
+      <a href="#book"><i>06</i>Book</a>
     </nav>
     <div class="menu__foot">
-      <a class="btn btn--primary btn--block" href="#book">Book now</a>
       <a class="menu__line" href="tel:+17625431986">(762) 543-1986</a>
       <a class="menu__line" href="mailto:masontill99@gmail.com">masontill99@gmail.com</a>
+      <p class="mono">Alpharetta / Johns Creek / Gwinnett County</p>
     </div>
   </div>
 
   <main id="main">
-    <!-- ============ HERO: SCROLL TO WASH ============ -->
+    <!-- ================= HERO: SCROLL TO WASH ================= -->
     <section class="seq seq--wash" id="top" aria-label="Scroll to wash the car" data-seq="wash">
       <div class="seq__sticky">
         <canvas class="seq__canvas" aria-hidden="true"></canvas>
         <img class="seq__static" src="assets/img/1B-clean.jpg" alt="A black SUV, freshly detailed, gleaming under hexagon studio lights" width="1920" height="1072">
         <div class="seq__shade" aria-hidden="true"></div>
+        <div class="frame-marks" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
 
-        <div class="loader" aria-live="polite">
+        <div class="loader" aria-hidden="true">
+          <span class="loader__pct">00</span>
           <div class="loader__bar"><i></i></div>
-          <span class="loader__pct">0%</span>
+          <span class="mono loader__label">Loading the studio</span>
         </div>
 
+        <ol class="hud-stages" aria-hidden="true">
+          <li data-at="0">As found</li>
+          <li data-at="0.08">Pre-rinse</li>
+          <li data-at="0.18">Snow foam</li>
+          <li data-at="0.5">Rinse</li>
+          <li data-at="0.88">Finish</li>
+        </ol>
+
+        <div class="hud-read mono" aria-hidden="true">
+          <span>Wash cycle</span>
+          <b class="hud-frame">001</b><span>/ 118</span>
+        </div>
+
+        <h1 class="sr">Glass Finish Mobile Detailing: premium mobile car detailing in Alpharetta, Johns Creek and Gwinnett County, GA</h1>
+
         <div class="seq__copy">
-          <h1 class="sr">Glass Finish Mobile Detailing: premium mobile car detailing in Alpharetta, Johns Creek and Gwinnett County, GA</h1>
           <div class="step" data-from="0" data-to="0.25">
             <p class="display">
               <span class="ln"><span>Bring it</span></span>
-              <span class="ln"><span class="accent">dirty.</span></span>
+              <span class="ln"><span class="chrome">dirty.</span></span>
             </p>
             <p class="step__sub ln"><span>Mobile detailing in Alpharetta, Johns Creek and Gwinnett County.</span></p>
           </div>
           <div class="step" data-from="0.25" data-to="0.7">
             <p class="display">
               <span class="ln"><span>Scroll to</span></span>
-              <span class="ln"><span><span class="accent">wash</span> it.</span></span>
+              <span class="ln"><span><span class="chrome">wash</span> it.</span></span>
             </p>
           </div>
           <div class="step step--final" data-from="0.7" data-to="1.01">
             <p class="display">
               <span class="ln"><span>A finish that</span></span>
-              <span class="ln"><span><span class="accent">speaks</span> for itself.</span></span>
+              <span class="ln"><span><span class="chrome">speaks</span> for</span></span>
+              <span class="ln"><span>itself.</span></span>
             </p>
             <div class="step__ctas ln">
               <span>
@@ -149,196 +172,355 @@
           </div>
         </div>
 
-        <div class="seq__hint" aria-hidden="true"><span>Scroll</span><i></i></div>
+        <div class="seq__hint" aria-hidden="true"><i></i><span class="mono">Scroll</span></div>
         <div class="seq__progress" aria-hidden="true"><i></i></div>
       </div>
     </section>
 
-    <!-- ============ LOOK CLOSER ============ -->
+    <!-- ================= MANIFESTO ================= -->
+    <section class="manifesto" aria-label="About Glass Finish">
+      <div class="wrap">
+        <p class="mono manifesto__tag" data-reveal>Glass Finish / Mobile detailing studio / North Atlanta</p>
+        <p class="manifesto__text" id="manifesto">We bring the studio to your driveway. Professional products, professional equipment and the patience to get the paint, the glass, the wheels and every seat exactly right. You hand over the keys. We hand back something you'll want to stand and look at.</p>
+        <dl class="facts">
+          <div data-reveal><dt class="mono">Starting at</dt><dd>$100</dd></div>
+          <div data-reveal><dt class="mono">Service levels</dt><dd>3</dd></div>
+          <div data-reveal><dt class="mono">Areas covered</dt><dd>3</dd></div>
+          <div data-reveal><dt class="mono">Driving for you</dt><dd>0 mi</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ================= LOOK CLOSER ================= -->
     <section class="seq seq--closer" id="closer" aria-label="Look closer at the finish" data-seq="closer">
       <div class="seq__sticky">
         <canvas class="seq__canvas" aria-hidden="true"></canvas>
         <img class="seq__static" src="assets/frames/closer/d/0118.webp" alt="Close-up of the SUV's glowing headlight, water beading on the polished hood" width="1600" height="900" loading="lazy">
         <div class="seq__shade" aria-hidden="true"></div>
+        <div class="frame-marks" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <div class="hud-read hud-read--top mono" aria-hidden="true">
+          <span>Inspection</span>
+          <b class="hud-frame">001</b><span>/ 118</span>
+        </div>
         <div class="seq__copy">
           <div class="step" data-from="0.04" data-to="1.01">
-            <h2 class="display"><span class="ln"><span>Look <span class="accent">closer.</span></span></span></h2>
+            <h2 class="display"><span class="ln"><span>Look <span class="chrome">closer.</span></span></span></h2>
           </div>
-          <div class="step step--line" data-from="0.72" data-to="1.01">
+          <div class="step step--line" data-from="0.7" data-to="1.01">
             <p class="step__sub ln"><span>Every panel. Every wheel. Every stitch. Done at your door.</span></p>
           </div>
         </div>
+        <div class="seq__progress" aria-hidden="true"><i></i></div>
       </div>
     </section>
 
-    <!-- ============ SERVICES ============ -->
-    <section class="section services" id="services" aria-labelledby="services-title">
+    <!-- ================= BEFORE / AFTER ================= -->
+    <section class="compare-sec" aria-labelledby="compare-title">
       <div class="wrap">
-        <header class="head" data-reveal>
-          <p class="eyebrow"><span>01</span>Services and pricing</p>
-          <h2 class="title" id="services-title">Three levels.<br><span class="accent">One standard.</span></h2>
-          <p class="lede">Every package is done by hand, at your home or office. Pick the level of care your vehicle needs; we bring everything else.</p>
-        </header>
-
-        <div class="tiers">
-          <article class="tier" data-reveal>
-            <p class="tier__no">I</p>
-            <h3 class="tier__name">Full Detail</h3>
-            <p class="tier__price"><small>from</small>$100</p>
-            <p class="tier__desc">Interior and exterior, start to finish.</p>
-            <ul class="tier__list">
-              <li>Hand wash</li>
-              <li>Wheels and tires</li>
-              <li>Full interior vacuum</li>
-              <li>Windows, inside and out</li>
-            </ul>
-            <a class="tier__cta" href="#book" data-service="Full Detail">Book Full <span aria-hidden="true">&rarr;</span></a>
-          </article>
-          <article class="tier" data-reveal>
-            <p class="tier__no">II</p>
-            <h3 class="tier__name">Premium Detail</h3>
-            <p class="tier__price"><small>from</small>$150</p>
-            <p class="tier__desc">Everything in Full, plus:</p>
-            <ul class="tier__list">
-              <li>Deep interior cleaning</li>
-              <li>Leather conditioning</li>
-              <li>Tire shine</li>
-            </ul>
-            <a class="tier__cta" href="#book" data-service="Premium Detail">Book Premium <span aria-hidden="true">&rarr;</span></a>
-          </article>
-          <article class="tier" data-reveal>
-            <p class="tier__no">III</p>
-            <h3 class="tier__name">Ultimate Detail</h3>
-            <p class="tier__price"><small>from</small>$200</p>
-            <p class="tier__desc">The complete treatment.</p>
-            <ul class="tier__list">
-              <li>Deep interior restoration</li>
-              <li>Deep exterior restoration</li>
-              <li>Extra attention to every finish</li>
-            </ul>
-            <a class="tier__cta" href="#book" data-service="Ultimate Detail">Book Ultimate <span aria-hidden="true">&rarr;</span></a>
-          </article>
+        <div class="sec-head" data-reveal>
+          <p class="mono sec-head__idx">Before / After</p>
+          <h2 class="title" id="compare-title">One visit.</h2>
+          <p class="sec-head__note">Drag the line. Same SUV, same studio light, before and after a full wash and finish.</p>
         </div>
-
-        <div class="tiers__note" data-reveal>
-          <p><strong>Window tint, motorcycles and classic cars:</strong> ask for a quote.</p>
-          <p class="muted">Prices can vary with vehicle size and condition.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ AREA STRIP ============ -->
-    <div class="strip" aria-hidden="true">
-      <div class="strip__track">
-        <span>Alpharetta</span><i></i><span>Johns Creek</span><i></i><span>Gwinnett County</span><i></i>
-        <span>Alpharetta</span><i></i><span>Johns Creek</span><i></i><span>Gwinnett County</span><i></i>
-      </div>
-    </div>
-
-    <!-- ============ GALLERY ============ -->
-    <section class="section work" id="work" aria-labelledby="work-title">
-      <div class="wrap">
-        <header class="head head--split" data-reveal>
-          <div>
-            <p class="eyebrow"><span>02</span>Recent work</p>
-            <h2 class="title" id="work-title">Real cars.<br><span class="accent">Real results.</span></h2>
+        <div class="compare" id="compare" data-reveal style="--pos: 50%">
+          <img class="compare__after" src="assets/img/1B-clean.jpg" alt="After: the black SUV clean and glossy" width="1920" height="1072" loading="lazy" decoding="async">
+          <div class="compare__before">
+            <img src="assets/img/1A-dirty.jpg" alt="Before: the same SUV caked in mud and dirt" width="1920" height="1072" loading="lazy" decoding="async">
           </div>
-          <p class="lede">Every photo here is a client vehicle we detailed, photographed on the job. Tap any image to see it full size.</p>
-        </header>
-
-        <ul class="gallery" id="gallery">
-          <li data-reveal><button type="button" class="gallery__item" data-index="0"><img src="assets/gallery/truck-front.jpg" alt="Black Ford F-150 on a wet driveway after a full exterior detail, paint reflecting the trees" width="1050" height="1400" loading="lazy" decoding="async"></button><p class="gallery__cap">Ford F-150, exterior</p></li>
-          <li data-reveal><button type="button" class="gallery__item" data-index="1"><img src="assets/gallery/classic-jaguar.jpg" alt="White classic Jaguar roadster with polished chrome grille and wire wheels in a checkered-floor garage" width="1400" height="1400" loading="lazy" decoding="async"></button><p class="gallery__cap">Classic Jaguar roadster</p></li>
-          <li data-reveal><button type="button" class="gallery__item" data-index="2"><img src="assets/gallery/truck-interior-front.jpg" alt="Front cabin of a black pickup truck with cleaned leather seats, dashboard and door panels" width="1050" height="1400" loading="lazy" decoding="async"></button><p class="gallery__cap">Truck interior, front</p></li>
-          <li data-reveal><button type="button" class="gallery__item" data-index="3"><img src="assets/gallery/wheel-detail.jpg" alt="Close-up of a glossy black and gold aftermarket wheel and off-road tire after cleaning" width="1050" height="1400" loading="lazy" decoding="async"></button><p class="gallery__cap">Wheels and tires</p></li>
-          <li data-reveal><button type="button" class="gallery__item" data-index="4"><img src="assets/gallery/suv-interior.jpg" alt="Clean SUV cabin with light cloth seats, steering wheel and center console" width="576" height="720" loading="lazy" decoding="async"></button><p class="gallery__cap">SUV interior</p></li>
-          <li data-reveal><button type="button" class="gallery__item" data-index="5"><img src="assets/gallery/truck-doors-open.jpg" alt="Black Ford F-150 parked on a driveway with all doors open during an interior detail" width="1050" height="1400" loading="lazy" decoding="async"></button><p class="gallery__cap">Ford F-150, doors open</p></li>
-          <li data-reveal><button type="button" class="gallery__item" data-index="6"><img src="assets/gallery/classic-convertible.jpg" alt="Teal 1940s convertible with its hood open, showing a cleaned engine bay, in a garage with a checkered floor" width="1400" height="1400" loading="lazy" decoding="async"></button><p class="gallery__cap">1940s convertible, engine bay</p></li>
-          <li data-reveal><button type="button" class="gallery__item" data-index="7"><img src="assets/gallery/leather-seats.jpg" alt="Second-row black leather captain's seats in a minivan after deep interior cleaning" width="576" height="720" loading="lazy" decoding="async"></button><p class="gallery__cap">Leather seats</p></li>
-          <li data-reveal><button type="button" class="gallery__item" data-index="8"><img src="assets/gallery/truck-side-gloss.jpg" alt="Side of a black F-150 XLT with glossy paint mirroring the trees and sky" width="720" height="959" loading="lazy" decoding="async"></button><p class="gallery__cap">Paint gloss, F-150 XLT</p></li>
-          <li data-reveal><button type="button" class="gallery__item" data-index="9"><img src="assets/gallery/truck-interior-rear.jpg" alt="Rear bench of a black pickup truck with cleaned leather seats and carpets" width="1050" height="1400" loading="lazy" decoding="async"></button><p class="gallery__cap">Truck interior, rear</p></li>
-        </ul>
+          <div class="compare__line" aria-hidden="true"><span><svg viewBox="0 0 24 24"><path d="M9 6 3 12l6 6M15 6l6 6-6 6"/></svg></span></div>
+          <span class="compare__tag compare__tag--l mono" aria-hidden="true">Before</span>
+          <span class="compare__tag compare__tag--r mono" aria-hidden="true">After</span>
+          <label class="sr" for="compare-range">Compare before and after</label>
+          <input class="compare__range" id="compare-range" type="range" min="0" max="100" value="50" step="0.1">
+        </div>
       </div>
     </section>
 
-    <!-- ============ HOW IT WORKS ============ -->
-    <section class="section process" id="process" aria-labelledby="process-title">
+    <!-- ================= SERVICES ================= -->
+    <section class="section" id="services" aria-labelledby="services-title">
       <div class="wrap">
-        <header class="head" data-reveal>
-          <p class="eyebrow"><span>03</span>How it works</p>
-          <h2 class="title" id="process-title">Three steps.<br><span class="accent">Zero driving.</span></h2>
-        </header>
-        <ol class="steps">
-          <li data-reveal>
-            <span class="steps__no">01</span>
-            <h3>Book online or text us</h3>
-            <p>Choose a package, tell us about the vehicle and when suits you. We confirm the time and price by text.</p>
+        <div class="sec-head" data-reveal>
+          <p class="mono sec-head__idx">01 / Services and pricing</p>
+          <h2 class="title" id="services-title">Choose your level.</h2>
+          <p class="sec-head__note">Every package is done by hand, at your home or office. Prices can vary with vehicle size and condition. We confirm yours by text before we start.</p>
+        </div>
+
+        <div class="seg" role="tablist" aria-label="Choose a package to compare">
+          <button type="button" role="tab" aria-selected="true" data-show="1">Full</button>
+          <button type="button" role="tab" aria-selected="false" data-show="2">Premium</button>
+          <button type="button" role="tab" aria-selected="false" data-show="3">Ultimate</button>
+          <i class="seg__thumb" aria-hidden="true"></i>
+        </div>
+
+        <div class="spec-wrap" data-reveal>
+          <table class="spec" id="spec" data-show="1">
+            <caption class="sr">What is included in each detailing package</caption>
+            <thead>
+              <tr>
+                <th scope="col"><span class="mono">Package</span></th>
+                <th scope="col">
+                  <span class="spec__lvl mono">Level I</span>
+                  <span class="spec__name">Full</span>
+                  <span class="spec__price"><small class="mono">from</small>$100</span>
+                  <span class="spec__blurb">Interior and exterior, start to finish.</span>
+                </th>
+                <th scope="col">
+                  <span class="spec__lvl mono">Level II</span>
+                  <span class="spec__name">Premium</span>
+                  <span class="spec__price"><small class="mono">from</small>$150</span>
+                  <span class="spec__blurb">Everything in Full, taken deeper.</span>
+                </th>
+                <th scope="col">
+                  <span class="spec__lvl mono">Level III</span>
+                  <span class="spec__name">Ultimate</span>
+                  <span class="spec__price"><small class="mono">from</small>$200</span>
+                  <span class="spec__blurb">The complete treatment.</span>
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Hand wash</th><td><i class="y" aria-label="Included"></i></td><td><i class="y" aria-label="Included"></i></td><td><i class="y" aria-label="Included"></i></td></tr>
+              <tr><th scope="row">Wheels and tires</th><td><i class="y" aria-label="Included"></i></td><td><i class="y" aria-label="Included"></i></td><td><i class="y" aria-label="Included"></i></td></tr>
+              <tr><th scope="row">Interior vacuum</th><td><i class="y" aria-label="Included"></i></td><td><i class="y" aria-label="Included"></i></td><td><i class="y" aria-label="Included"></i></td></tr>
+              <tr><th scope="row">Windows, inside and out</th><td><i class="y" aria-label="Included"></i></td><td><i class="y" aria-label="Included"></i></td><td><i class="y" aria-label="Included"></i></td></tr>
+              <tr><th scope="row">Deep interior cleaning</th><td><i class="n" aria-label="Not included"></i></td><td><i class="y" aria-label="Included"></i></td><td><i class="y" aria-label="Included"></i></td></tr>
+              <tr><th scope="row">Leather conditioning</th><td><i class="n" aria-label="Not included"></i></td><td><i class="y" aria-label="Included"></i></td><td><i class="y" aria-label="Included"></i></td></tr>
+              <tr><th scope="row">Tire shine</th><td><i class="n" aria-label="Not included"></i></td><td><i class="y" aria-label="Included"></i></td><td><i class="y" aria-label="Included"></i></td></tr>
+              <tr><th scope="row">Deep interior and exterior restoration</th><td><i class="n" aria-label="Not included"></i></td><td><i class="n" aria-label="Not included"></i></td><td><i class="y" aria-label="Included"></i></td></tr>
+              <tr><th scope="row">Extra attention to every finish</th><td><i class="n" aria-label="Not included"></i></td><td><i class="n" aria-label="Not included"></i></td><td><i class="y" aria-label="Included"></i></td></tr>
+            </tbody>
+            <tfoot>
+              <tr>
+                <th scope="row"></th>
+                <td><a class="link-cta" href="#book" data-service="Full Detail">Book Full</a></td>
+                <td><a class="link-cta" href="#book" data-service="Premium Detail">Book Premium</a></td>
+                <td><a class="link-cta" href="#book" data-service="Ultimate Detail">Book Ultimate</a></td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+
+        <div class="quote-row" data-reveal>
+          <p class="mono">Quoted separately</p>
+          <ul>
+            <li>Window tint</li>
+            <li>Motorcycles</li>
+            <li>Classic cars</li>
+          </ul>
+          <a class="link-cta" href="#book" data-service="Window tint">Ask for a quote</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= WORK (horizontal film strip) ================= -->
+    <section class="work" id="work" aria-labelledby="work-title">
+      <div class="work__pin">
+        <div class="wrap work__head">
+          <div class="sec-head sec-head--tight">
+            <p class="mono sec-head__idx">02 / Client work</p>
+            <h2 class="title" id="work-title">Real cars.<br>Real results.</h2>
+          </div>
+          <div class="work__meta">
+            <p class="sec-head__note">Every photo here is a client vehicle, photographed on the job. Select one to see it full size.</p>
+            <p class="mono work__count"><b id="work-pos">01</b> / 10</p>
+          </div>
+        </div>
+        <div class="work__viewport">
+          <ul class="strip-g" id="gallery">
+            <li><button type="button" class="shot" data-index="0"><img src="assets/gallery/truck-front.jpg" alt="Black Ford F-150 on a wet driveway after a full exterior detail, paint reflecting the trees" width="1050" height="1400" loading="lazy" decoding="async"></button><p class="shot__cap mono"><span>01</span>Ford F-150 / Exterior</p></li>
+            <li><button type="button" class="shot" data-index="1"><img src="assets/gallery/classic-jaguar.jpg" alt="White classic Jaguar roadster with polished chrome grille and wire wheels in a checkered-floor garage" width="1400" height="1400" loading="lazy" decoding="async"></button><p class="shot__cap mono"><span>02</span>Jaguar roadster / Classic</p></li>
+            <li><button type="button" class="shot" data-index="2"><img src="assets/gallery/truck-interior-front.jpg" alt="Front cabin of a black pickup truck with cleaned leather seats, dashboard and door panels" width="1050" height="1400" loading="lazy" decoding="async"></button><p class="shot__cap mono"><span>03</span>Pickup / Front cabin</p></li>
+            <li><button type="button" class="shot" data-index="3"><img src="assets/gallery/wheel-detail.jpg" alt="Close-up of a glossy black and gold aftermarket wheel and off-road tire after cleaning" width="1050" height="1400" loading="lazy" decoding="async"></button><p class="shot__cap mono"><span>04</span>Wheel and tire</p></li>
+            <li><button type="button" class="shot" data-index="4"><img src="assets/gallery/classic-convertible.jpg" alt="Teal 1940s convertible with its hood open, showing a cleaned engine bay, in a garage with a checkered floor" width="1400" height="1400" loading="lazy" decoding="async"></button><p class="shot__cap mono"><span>05</span>1940s convertible / Engine bay</p></li>
+            <li><button type="button" class="shot" data-index="5"><img src="assets/gallery/suv-interior.jpg" alt="Clean SUV cabin with light cloth seats, steering wheel and center console" width="576" height="720" loading="lazy" decoding="async"></button><p class="shot__cap mono"><span>06</span>SUV / Interior</p></li>
+            <li><button type="button" class="shot" data-index="6"><img src="assets/gallery/truck-doors-open.jpg" alt="Black Ford F-150 parked on a driveway with all doors open during an interior detail" width="1050" height="1400" loading="lazy" decoding="async"></button><p class="shot__cap mono"><span>07</span>Ford F-150 / Doors open</p></li>
+            <li><button type="button" class="shot" data-index="7"><img src="assets/gallery/leather-seats.jpg" alt="Second-row black leather captain's seats in a minivan after deep interior cleaning" width="576" height="720" loading="lazy" decoding="async"></button><p class="shot__cap mono"><span>08</span>Leather / Second row</p></li>
+            <li><button type="button" class="shot" data-index="8"><img src="assets/gallery/truck-side-gloss.jpg" alt="Side of a black F-150 XLT with glossy paint mirroring the trees and sky" width="720" height="959" loading="lazy" decoding="async"></button><p class="shot__cap mono"><span>09</span>F-150 XLT / Paint gloss</p></li>
+            <li><button type="button" class="shot" data-index="9"><img src="assets/gallery/truck-interior-rear.jpg" alt="Rear bench of a black pickup truck with cleaned leather seats and carpets" width="1050" height="1400" loading="lazy" decoding="async"></button><p class="shot__cap mono"><span>10</span>Pickup / Rear bench</p></li>
+            <li class="strip-g__end">
+              <p class="mono">More on Instagram</p>
+              <a class="strip-g__ig" href="https://www.instagram.com/glassfinishmd/" target="_blank" rel="noopener">@glassfinishmd <span aria-hidden="true">&nearr;</span></a>
+            </li>
+          </ul>
+        </div>
+        <div class="wrap"><div class="work__bar" aria-hidden="true"><i></i></div></div>
+      </div>
+    </section>
+
+    <!-- ================= REVIEWS ================= -->
+    <section class="section reviews" id="reviews" aria-labelledby="reviews-title">
+      <div class="wrap">
+        <div class="sec-head" data-reveal>
+          <p class="mono sec-head__idx">03 / Word of mouth</p>
+          <h2 class="title" id="reviews-title">From the driveway.</h2>
+        </div>
+
+        <!-- Filled from js/reviews.js. Only real, client-approved reviews go there. -->
+        <div class="rv" id="rv" hidden>
+          <div class="rv__stage" aria-live="polite">
+            <blockquote class="rv__quote" id="rv-quote"></blockquote>
+            <p class="rv__who"><b id="rv-name"></b><span class="mono" id="rv-meta"></span></p>
+          </div>
+          <div class="rv__ctrl">
+            <p class="mono"><b id="rv-i">01</b> / <span id="rv-n">01</span></p>
+            <div>
+              <button type="button" class="icon-btn" id="rv-prev" aria-label="Previous review"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 8 12l7 7"/></svg></button>
+              <button type="button" class="icon-btn" id="rv-next" aria-label="Next review"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="nd" data-reveal>
+          <div class="nd__badge" aria-hidden="true">
+            <svg viewBox="0 0 64 64"><path d="M32 4 9 12v18c0 15 10 26 23 30 13-4 23-15 23-30V12z"/><path d="m21 32 8 8 15-16"/></svg>
+          </div>
+          <div class="nd__body">
+            <p class="nd__title">Verified business on Nextdoor</p>
+            <p class="nd__text">Glass Finish is a verified local business on Nextdoor in Alpharetta. Had a detail with us? Your recommendation there helps your neighbors find us.</p>
+          </div>
+          <div class="nd__links">
+            <a class="btn btn--ghost" href="https://nextdoor.com/pages/glass-finish-mobile-detail-alpharetta-ga/" target="_blank" rel="noopener">See us on Nextdoor</a>
+            <a class="link-cta" href="https://www.instagram.com/glassfinishmd/" target="_blank" rel="noopener">Follow @glassfinishmd</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROCESS ================= -->
+    <section class="section process" id="process" aria-labelledby="process-title">
+      <div class="wrap process__grid">
+        <div class="sec-head process__head">
+          <p class="mono sec-head__idx">04 / How it works</p>
+          <h2 class="title" id="process-title">Three steps. No driving.</h2>
+        </div>
+        <ol class="flow" id="flow">
+          <li>
+            <span class="flow__no">01</span>
+            <div>
+              <h3>Book online or text us</h3>
+              <p>Pick a package, tell us the vehicle and a day that suits you. We confirm the time and the price by text.</p>
+            </div>
           </li>
-          <li data-reveal>
-            <span class="steps__no">02</span>
-            <h3>We come to your home or office</h3>
-            <p>Driveway, garage or office lot. We arrive with professional products and equipment and get to work.</p>
+          <li>
+            <span class="flow__no">02</span>
+            <div>
+              <h3>We come to your home or office</h3>
+              <p>Driveway, garage or office lot. We arrive with professional products and equipment and get to work while you get on with your day.</p>
+            </div>
           </li>
-          <li data-reveal>
-            <span class="steps__no">03</span>
-            <h3>Drive away with a glass finish</h3>
-            <p>Walk around it. Open the doors. Take it in. Then get back to your day.</p>
+          <li>
+            <span class="flow__no">03</span>
+            <div>
+              <h3>Drive away with a glass finish</h3>
+              <p>Walk around it. Open the doors. Take it in.</p>
+            </div>
           </li>
         </ol>
       </div>
     </section>
 
-    <!-- ============ WHY ============ -->
+    <!-- ================= WHY ================= -->
     <section class="section why" id="why" aria-labelledby="why-title">
-      <div class="wrap why__grid">
-        <header class="head" data-reveal>
-          <p class="eyebrow"><span>04</span>Why Glass Finish</p>
-          <h2 class="title" id="why-title">Studio results.<br><span class="accent">Your driveway.</span></h2>
-        </header>
-        <ul class="why__list">
-          <li data-reveal>
-            <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 36s-11-11.2-11-19a11 11 0 0 1 22 0c0 7.8-11 19-11 19Z"/><circle cx="20" cy="17" r="4"/></svg>
-            <h3>We come to you</h3>
-            <p>Home, office or wherever the car is parked across Alpharetta, Johns Creek and Gwinnett County.</p>
-          </li>
-          <li data-reveal>
-            <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M14 4h8v6h-8z"/><path d="M22 7h6l3 3"/><path d="M12 14h12l3 6v16H9V20z"/><path d="M9 24h18"/></svg>
-            <h3>Professional products and equipment</h3>
-            <p>Pro-grade chemicals, tools and techniques, chosen for each surface. Nothing off a gas-station shelf.</p>
-          </li>
-          <li data-reveal>
-            <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M3 26v-5l4-1 5-6h12l6 6 6 1v5"/><circle cx="11" cy="27" r="3.5"/><circle cx="29" cy="27" r="3.5"/><path d="M14.5 27h11M3 26h4.5M32.5 26H37"/></svg>
-            <h3>Trucks, SUVs, motorcycles and classics</h3>
-            <p>Daily drivers, work trucks, family SUVs and weekend classics. Same care, every time.</p>
-          </li>
-          <li data-reveal>
-            <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 4 6 9v10c0 8.5 6 14.5 14 17 8-2.5 14-8.5 14-17V9z"/><path d="m13.5 20 4.5 4.5 8.5-9"/></svg>
-            <h3>Local and verified on Nextdoor</h3>
-            <p>A local Georgia business you can look up and verify on Nextdoor.</p>
-          </li>
+      <div class="wrap">
+        <div class="sec-head" data-reveal>
+          <p class="mono sec-head__idx">05 / Why Glass Finish</p>
+          <h2 class="title" id="why-title">The short version.</h2>
+        </div>
+        <ul class="rows">
+          <li data-reveal><span class="mono">A</span><h3>We come to you</h3><p>Home, office or wherever the car is parked across Alpharetta, Johns Creek and Gwinnett County.</p></li>
+          <li data-reveal><span class="mono">B</span><h3>Professional products and equipment</h3><p>Pro-grade chemicals, tools and techniques, chosen for each surface. Nothing off a gas-station shelf.</p></li>
+          <li data-reveal><span class="mono">C</span><h3>Trucks, SUVs, motorcycles and classics</h3><p>Daily drivers, work trucks, family SUVs and weekend classics. Same care every time.</p></li>
+          <li data-reveal><span class="mono">D</span><h3>Local and verified on Nextdoor</h3><p>A local business you can look up and check. <a href="https://nextdoor.com/pages/glass-finish-mobile-detail-alpharetta-ga/" target="_blank" rel="noopener">See the Nextdoor page</a>.</p></li>
         </ul>
       </div>
     </section>
 
-    <!-- ============ BOOKING ============ -->
+    <!-- ================= AREA ================= -->
+    <section class="section area" id="area" aria-labelledby="area-title">
+      <div class="wrap area__grid">
+        <div class="sec-head" data-reveal>
+          <p class="mono sec-head__idx">06 / Service area</p>
+          <h2 class="title" id="area-title">North Atlanta, at your door.</h2>
+          <p class="sec-head__note">We cover Alpharetta, Johns Creek and Gwinnett County. Just outside? Text us your area and we'll tell you straight away.</p>
+          <ul class="area__list">
+            <li><b>Alpharetta</b><span class="mono">34.075&deg; N / 84.294&deg; W</span></li>
+            <li><b>Johns Creek</b><span class="mono">34.029&deg; N / 84.199&deg; W</span></li>
+            <li><b>Gwinnett County</b><span class="mono">33.961&deg; N / 84.024&deg; W</span></li>
+          </ul>
+        </div>
+        <figure class="map" data-reveal>
+          <svg viewBox="0 0 600 400" role="img" aria-labelledby="map-title">
+            <title id="map-title">Schematic map showing Alpharetta, Johns Creek and Gwinnett County, plotted by latitude and longitude</title>
+            <g class="map__grid">
+              <path d="M0 50H600M0 100H600M0 150H600M0 200H600M0 250H600M0 300H600M0 350H600M50 0V400M100 0V400M150 0V400M200 0V400M250 0V400M300 0V400M350 0V400M400 0V400M450 0V400M500 0V400M550 0V400"/>
+            </g>
+            <path class="map__route" d="M84 81 L227 165 L489 287"/>
+            <g class="map__pt" style="--d:0s"><circle class="ring r3" cx="84" cy="81" r="70"/><circle class="ring r2" cx="84" cy="81" r="42"/><circle class="ring r1" cx="84" cy="81" r="18"/><circle class="dot" cx="84" cy="81" r="4"/><text x="100" y="66">Alpharetta</text></g>
+            <g class="map__pt" style="--d:.2s"><circle class="ring r3" cx="227" cy="165" r="70"/><circle class="ring r2" cx="227" cy="165" r="42"/><circle class="ring r1" cx="227" cy="165" r="18"/><circle class="dot" cx="227" cy="165" r="4"/><text x="243" y="150">Johns Creek</text></g>
+            <g class="map__pt" style="--d:.4s"><circle class="ring r3" cx="489" cy="287" r="90"/><circle class="ring r2" cx="489" cy="287" r="54"/><circle class="ring r1" cx="489" cy="287" r="22"/><circle class="dot" cx="489" cy="287" r="4"/><text x="380" y="252">Gwinnett County</text></g>
+            <text class="map__n" x="572" y="34">N</text><path class="map__arrow" d="M576 60V42M571 48l5-6 5 6"/>
+          </svg>
+          <figcaption class="mono">Plotted to scale by latitude and longitude. Not a road map.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section class="section faq" id="faq" aria-labelledby="faq-title">
+      <div class="wrap faq__grid">
+        <div class="sec-head" data-reveal>
+          <p class="mono sec-head__idx">07 / Questions</p>
+          <h2 class="title" id="faq-title">Before you ask.</h2>
+        </div>
+        <div class="acc">
+          <details data-reveal>
+            <summary>Where do you work?<i aria-hidden="true"></i></summary>
+            <p>We're fully mobile across Alpharetta, Johns Creek and Gwinnett County. We come to your home, your office or wherever the car is parked.</p>
+          </details>
+          <details data-reveal>
+            <summary>How much does a detail cost?<i aria-hidden="true"></i></summary>
+            <p>Full Detail starts at $100, Premium at $150 and Ultimate at $200. The final price depends on the vehicle's size and condition, and we confirm it with you by text before we start.</p>
+          </details>
+          <details data-reveal>
+            <summary>What vehicles do you take?<i aria-hidden="true"></i></summary>
+            <p>Cars, trucks, SUVs, motorcycles and classic cars. Motorcycles and classics are quoted individually, so send us the year, make and model.</p>
+          </details>
+          <details data-reveal>
+            <summary>Do you do window tint?<i aria-hidden="true"></i></summary>
+            <p>Yes. Ask for a quote with your vehicle's year, make and model and we'll come back to you.</p>
+          </details>
+          <details data-reveal>
+            <summary>How do I book?<i aria-hidden="true"></i></summary>
+            <p>Use the form below, text or call <a href="tel:+17625431986">(762) 543-1986</a>, or email <a href="mailto:masontill99@gmail.com">masontill99@gmail.com</a>. We'll confirm the time and the price by text.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= BOOKING ================= -->
     <section class="book" id="book" aria-labelledby="book-title">
       <div class="book__bg" aria-hidden="true"></div>
       <div class="wrap book__grid">
         <div class="book__intro" data-reveal>
-          <p class="eyebrow"><span>05</span>Book your detail</p>
-          <h2 class="title title--xl" id="book-title">Keys back.<br><span class="accent">Jaw drops.</span></h2>
-          <p class="lede">Tell us about the vehicle and when you'd like it done. We'll text you to confirm the time and the price.</p>
+          <p class="mono sec-head__idx">08 / Book</p>
+          <h2 class="display display--book" id="book-title">Keys back.<br><span class="chrome">Jaw drops.</span></h2>
+          <p class="book__lede">Tell us about the vehicle and when you'd like it done. We'll text you to confirm the time and the price.</p>
           <dl class="book__facts">
-            <div><dt>Text or call</dt><dd><a href="tel:+17625431986">(762) 543-1986</a></dd></div>
-            <div><dt>Email</dt><dd><a href="mailto:masontill99@gmail.com">masontill99@gmail.com</a></dd></div>
-            <div><dt>Service area</dt><dd>Alpharetta, Johns Creek and Gwinnett County, GA</dd></div>
+            <div><dt class="mono">Text or call</dt><dd><a href="tel:+17625431986">(762) 543-1986</a></dd></div>
+            <div><dt class="mono">Email</dt><dd><a href="mailto:masontill99@gmail.com">masontill99@gmail.com</a></dd></div>
+            <div><dt class="mono">Area</dt><dd>Alpharetta, Johns Creek, Gwinnett County</dd></div>
           </dl>
         </div>
 
         <div class="panel" data-reveal>
+          <div class="panel__head">
+            <p class="mono">Booking request</p>
+            <p class="mono panel__step"><span id="form-filled">0</span> / 6</p>
+          </div>
+
           <div class="panel__square" hidden>
             <a class="btn btn--primary btn--block" id="square-btn" href="#" target="_blank" rel="noopener">Book instantly online</a>
-            <p class="panel__or"><span>or send a request by text</span></p>
+            <p class="panel__or mono"><span>or send a request by text</span></p>
           </div>
 
           <form class="form" id="book-form" novalidate>
@@ -361,37 +543,34 @@
               </div>
               <p class="field__err" id="e-vehicle"></p>
             </fieldset>
-            <div class="row row--2">
-              <div class="field">
-                <label for="f-service">Service</label>
-                <div class="select">
-                  <select id="f-service" name="service" required>
-                    <option value="">Choose a service</option>
-                    <option>Full Detail</option>
-                    <option>Premium Detail</option>
-                    <option>Ultimate Detail</option>
-                    <option>Window tint</option>
-                    <option>Not sure</option>
-                  </select>
-                </div>
-                <p class="field__err" id="e-service"></p>
+            <fieldset class="field field--group">
+              <legend>Service</legend>
+              <div class="chips" id="service-chips">
+                <label><input type="radio" name="service" value="Full Detail" required><span>Full <small>$100+</small></span></label>
+                <label><input type="radio" name="service" value="Premium Detail"><span>Premium <small>$150+</small></span></label>
+                <label><input type="radio" name="service" value="Ultimate Detail"><span>Ultimate <small>$200+</small></span></label>
+                <label><input type="radio" name="service" value="Window tint"><span>Window tint</span></label>
+                <label><input type="radio" name="service" value="Not sure"><span>Not sure</span></label>
               </div>
+              <p class="field__err" id="e-service"></p>
+            </fieldset>
+            <div class="row row--2">
               <div class="field">
                 <label for="f-date">Preferred date</label>
                 <input id="f-date" name="date" type="date" required>
                 <p class="field__err" id="e-date"></p>
               </div>
+              <div class="field">
+                <label for="f-area">Address or area</label>
+                <input id="f-area" name="area" type="text" autocomplete="street-address" placeholder="e.g. Johns Creek" required>
+                <p class="field__err" id="e-area"></p>
+              </div>
             </div>
             <div class="field">
-              <label for="f-area">Address or area</label>
-              <input id="f-area" name="area" type="text" autocomplete="street-address" placeholder="e.g. Johns Creek, near Medlock Bridge" required>
-              <p class="field__err" id="e-area"></p>
-            </div>
-            <div class="field">
-              <label for="f-notes">Notes <span class="muted">(optional)</span></label>
+              <label for="f-notes">Notes <span class="opt">(optional)</span></label>
               <textarea id="f-notes" name="notes" rows="3" placeholder="Pet hair, stains, best time of day, gate code..."></textarea>
             </div>
-            <button class="btn btn--primary btn--block" type="submit">Send booking request</button>
+            <button class="btn btn--primary btn--block btn--lg" type="submit">Send booking request <span aria-hidden="true">&rarr;</span></button>
             <p class="form__fine">Opens a pre-filled text message to (762) 543-1986. No account needed.</p>
           </form>
 
@@ -404,7 +583,7 @@
               <a class="btn btn--primary btn--block" id="sms-again" href="#">Open the text again</a>
               <a class="btn btn--ghost btn--block" href="tel:+17625431986">Or call (762) 543-1986</a>
               <a class="done__mail" id="mail-fallback" href="mailto:masontill99@gmail.com">No texting on this device? Email masontill99@gmail.com</a>
-              <button class="done__edit" type="button" id="book-edit">Edit details</button>
+              <button class="done__edit mono" type="button" id="book-edit">Edit details</button>
             </div>
           </div>
         </div>
@@ -412,63 +591,62 @@
     </section>
   </main>
 
-  <!-- ============ FOOTER ============ -->
+  <!-- ================= FOOTER ================= -->
   <footer class="foot">
     <div class="wrap">
       <div class="foot__top">
-        <div class="foot__brand">
-          <img src="assets/img/logo-640.png" alt="Glass Finish Mobile Detailing logo" width="640" height="445" loading="lazy">
-        </div>
+        <img class="foot__logo" src="assets/img/logo-640.png" alt="Glass Finish Mobile Detailing logo" width="640" height="445" loading="lazy">
         <div class="foot__cols">
           <div>
             <p class="foot__name">Glass Finish Mobile Detailing</p>
             <p class="foot__tag">Professional results. Convenient service. A finish that speaks for itself.</p>
           </div>
           <div>
-            <h3 class="foot__h">Contact</h3>
+            <p class="mono foot__h">Contact</p>
             <p><a href="tel:+17625431986">(762) 543-1986</a></p>
             <p><a href="mailto:masontill99@gmail.com">masontill99@gmail.com</a></p>
           </div>
           <div>
-            <h3 class="foot__h">Service area</h3>
-            <p>Alpharetta, Johns Creek<br>and Gwinnett County, GA</p>
+            <p class="mono foot__h">Service area</p>
+            <p>Alpharetta, Johns Creek and Gwinnett County, GA</p>
           </div>
           <div>
-            <h3 class="foot__h">Follow</h3>
-            <p><a href="https://www.instagram.com/glassfinishmd/" target="_blank" rel="noopener">Instagram @glassfinishmd</a></p>
+            <p class="mono foot__h">Follow</p>
+            <p><a href="https://www.instagram.com/glassfinishmd/" target="_blank" rel="noopener">Instagram</a></p>
+            <p><a href="https://nextdoor.com/pages/glass-finish-mobile-detail-alpharetta-ga/" target="_blank" rel="noopener">Nextdoor</a></p>
           </div>
         </div>
       </div>
-      <div class="foot__bottom">
-        <p>&copy; <span id="year">2026</span> Glass Finish Mobile Detailing. All rights reserved.</p>
-        <a href="#top">Back to top <span aria-hidden="true">&uarr;</span></a>
+      <p class="foot__word" aria-hidden="true">Glass Finish</p>
+      <div class="foot__bottom mono">
+        <p>&copy; <span id="year">2026</span> Glass Finish Mobile Detailing</p>
+        <a href="#top">Back to top &uarr;</a>
       </div>
     </div>
   </footer>
 
-  <!-- ============ MOBILE ACTION BAR ============ -->
+  <!-- ================= MOBILE ACTION BAR ================= -->
   <div class="mbar" id="mbar">
     <a class="btn btn--primary" href="#book">Book now</a>
     <a class="btn btn--ghost" href="tel:+17625431986">Call</a>
   </div>
 
-  <!-- ============ LIGHTBOX ============ -->
+  <!-- ================= LIGHTBOX ================= -->
   <div class="lb" id="lightbox" role="dialog" aria-modal="true" aria-label="Gallery viewer" hidden>
-    <div class="lb__stage">
-      <img class="lb__img" alt="">
-    </div>
+    <div class="lb__stage"><img class="lb__img" alt=""></div>
     <div class="lb__bar">
-      <p class="lb__count"><span id="lb-i">01</span> / <span id="lb-n">10</span></p>
-      <p class="lb__cap" id="lb-cap"></p>
+      <p class="lb__count mono"><span id="lb-i">01</span> / <span id="lb-n">10</span></p>
+      <p class="lb__cap mono" id="lb-cap"></p>
       <div class="lb__nav">
-        <button type="button" class="lb__btn" data-lb="prev" aria-label="Previous image"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 8 12l7 7"/></svg></button>
-        <button type="button" class="lb__btn" data-lb="next" aria-label="Next image"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
-        <button type="button" class="lb__btn" data-lb="close" aria-label="Close viewer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+        <button type="button" class="icon-btn" data-lb="prev" aria-label="Previous image"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 8 12l7 7"/></svg></button>
+        <button type="button" class="icon-btn" data-lb="next" aria-label="Next image"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+        <button type="button" class="icon-btn" data-lb="close" aria-label="Close viewer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
       </div>
     </div>
   </div>
 
   <script src="js/frames.js"></script>
+  <script src="js/reviews.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>
