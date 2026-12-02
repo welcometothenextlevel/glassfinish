@@ -3,7 +3,7 @@
 /* ------------------------------------------------------------------
    SQUARE BOOKING LINK
    Paste the Square Appointments URL between the quotes to show a
-   "Book instantly online" button above the booking form.
+   "Book instantly online" button in the booking section.
    ------------------------------------------------------------------ */
 const SQUARE_BOOKING_URL = "";
 
@@ -19,68 +19,63 @@ const BOOKING_EMAIL = "masontill99@gmail.com";
 
   $("#year").textContent = new Date().getFullYear();
 
-  /* ---------- Reviews: real client reviews from js/reviews.js ---------- */
+  /* ---------- Real work: photo slider ---------- */
+  const photos = [
+    ["truck-side-gloss.jpg", "F-150 XLT, paintwork", "Side of a black F-150 XLT, the glossy paint mirroring trees and sky"],
+    ["truck-front.jpg", "F-150, exterior", "A black Ford F-150 on a wet driveway after an exterior detail"],
+    ["classic-jaguar.jpg", "Jaguar roadster", "White classic Jaguar roadster with polished chrome grille and wire wheels"],
+    ["wheel-detail.jpg", "Wheel and tire", "Close-up of a gloss black and gold wheel on an off-road tire after cleaning"],
+    ["classic-convertible.jpg", "1940s convertible, engine bay", "Teal 1940s convertible with its hood open, showing a cleaned engine bay"],
+    ["truck-interior-rear.jpg", "Pickup, rear bench", "Rear bench of a black pickup truck with cleaned leather seats and carpets"],
+    ["suv-interior.jpg", "SUV interior", "Clean SUV cabin with light cloth seats, steering wheel and center console"],
+    ["leather-seats.jpg", "Leather, second row", "Second-row black leather captain's seats after a deep interior clean"],
+    ["truck-doors-open.jpg", "F-150, interior day", "Black Ford F-150 on a driveway with every door open during an interior detail"],
+    ["truck-interior-front.jpg", "Pickup, front cabin", "Front cabin of a black pickup truck with cleaned leather seats and dashboard"]
+  ];
+  const img = $("#slide-img");
+  if (img) {
+    let i = 0;
+    const show = (n) => {
+      i = (n + photos.length) % photos.length;
+      const [file, cap, alt] = photos[i];
+      img.src = "assets/gallery/" + file;
+      img.alt = alt;
+      $("#slide-cap").textContent = cap;
+      $("#slide-count").textContent = "/" + pad2(i + 1);
+      const next = new Image();
+      next.src = "assets/gallery/" + photos[(i + 1) % photos.length][0];
+    };
+    $("#slide-prev").addEventListener("click", () => show(i - 1));
+    $("#slide-next").addEventListener("click", () => show(i + 1));
+    let sx = 0;
+    img.addEventListener("touchstart", (e) => { sx = e.touches[0].clientX; }, { passive: true });
+    img.addEventListener("touchend", (e) => {
+      const dx = e.changedTouches[0].clientX - sx;
+      if (Math.abs(dx) > 40) show(i + (dx < 0 ? 1 : -1));
+    }, { passive: true });
+  }
+
+  /* ---------- Reviews: real client reviews only, from js/reviews.js ---------- */
   const reviews = (window.GF_REVIEWS || []).filter((r) => r && r.quote && r.name);
   if (reviews.length) {
-    const box = $("#quotes");
+    const box = $("#reviews");
     reviews.forEach((r) => {
       const q = document.createElement("blockquote");
+      q.className = "review";
+      q.style.margin = "0";
       const p = document.createElement("p");
-      p.textContent = r.quote;
+      p.textContent = "“" + r.quote + "”";
       const f = document.createElement("footer");
+      f.className = "mono";
       const b = document.createElement("b");
       b.textContent = r.name;
       f.appendChild(b);
-      const meta = [r.place, r.vehicle, r.source].filter(Boolean).join(", ");
-      if (meta) f.appendChild(document.createTextNode(", " + meta));
+      const meta = [r.place, r.vehicle, r.source].filter(Boolean).join(" / ");
+      if (meta) f.appendChild(document.createTextNode(" / " + meta));
       q.append(p, f);
       box.appendChild(q);
     });
-    $("#reviews").hidden = false;
-  }
-
-  /* ---------- Photograph viewer ---------- */
-  const viewer = $("#viewer");
-  const links = $$("[data-plate]");
-  if (viewer && typeof viewer.showModal === "function" && links.length) {
-    const vImg = $("#viewer-img");
-    let i = 0;
-    const show = (n) => {
-      i = (n + links.length) % links.length;
-      const a = links[i];
-      const img = $("img", a);
-      vImg.src = a.getAttribute("href");
-      vImg.alt = img.alt;
-      $("#viewer-cap").textContent = a.parentElement.querySelector("figcaption").textContent;
-      $("#viewer-count").textContent = `${pad2(i + 1)} of ${pad2(links.length)}`;
-    };
-    links.forEach((a, n) => a.addEventListener("click", (e) => {
-      e.preventDefault();
-      show(n);
-      viewer.showModal();
-      document.body.style.overflow = "hidden";
-    }));
-    viewer.addEventListener("close", () => {
-      document.body.style.overflow = "";
-      links[i].focus({ preventScroll: true });
-    });
-    viewer.addEventListener("click", (e) => {
-      const b = e.target.closest("[data-v]");
-      if (b) {
-        if (b.dataset.v === "close") viewer.close();
-        else show(i + (b.dataset.v === "next" ? 1 : -1));
-      } else if (e.target === viewer || e.target.tagName === "FIGURE") viewer.close();
-    });
-    viewer.addEventListener("keydown", (e) => {
-      if (e.key === "ArrowRight") show(i + 1);
-      if (e.key === "ArrowLeft") show(i - 1);
-    });
-    let sx = 0, sy = 0;
-    viewer.addEventListener("touchstart", (e) => { sx = e.touches[0].clientX; sy = e.touches[0].clientY; }, { passive: true });
-    viewer.addEventListener("touchend", (e) => {
-      const dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy;
-      if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy)) show(i + (dx < 0 ? 1 : -1));
-    }, { passive: true });
+    box.hidden = false;
   }
 
   /* ---------- Booking ---------- */
@@ -96,9 +91,10 @@ const BOOKING_EMAIL = "masontill99@gmail.com";
     $(".square").hidden = false;
   }
 
+  $$("[data-service]").forEach((a) => a.addEventListener("click", () => { f("service").value = a.dataset.service; }));
+
   const v = (n) => f(n).value.trim();
   const phoneDigits = () => { let d = v("phone").replace(/\D/g, ""); if (d.length === 11 && d[0] === "1") d = d.slice(1); return d; };
-
   const rules = {
     name: () => (v("name").length < 2 ? "Please write your name." : ""),
     phone: () => (phoneDigits().length !== 10 ? "Please give a 10-digit phone number." : ""),
@@ -155,7 +151,7 @@ const BOOKING_EMAIL = "masontill99@gmail.com";
     form.hidden = true;
     sent.hidden = false;
     sent.focus();
-    sent.scrollIntoView({ block: "start" });
+    sent.scrollIntoView({ block: "center" });
     window.location.href = sms;
   });
 
