@@ -1,15 +1,20 @@
 /* ------------------------------------------------------------------
-   CLIENT REVIEWS
-   Add real reviews from real clients only, with their permission.
-   The reviews slider appears on the site as soon as this list has
-   at least one entry. Copy the example line, remove the // and fill it in.
+   CUSTOMER REVIEWS
 
-   quote:   the client's words, exactly as they wrote them
-   name:    how they are happy to be credited (e.g. "Sarah M.")
-   place:   their town (optional)
-   vehicle: what was detailed (optional)
-   source:  where the review came from, e.g. "Google", "Nextdoor", "Text message" (optional)
+   Only add REAL reviews, copied word for word, from customers who are
+   happy to be quoted. While this list is empty the Reviews section and
+   the "Reviews" menu link stay hidden. Up to 6 reviews are shown.
+
+   Format of each review:
+   {
+     name:   "First name and initial",      e.g. "Sarah M."
+     place:  "Alpharetta, GA",
+     source: "Nextdoor" or "Google",
+     text:   "exact words of the review"
+   }
+
+   Example (remove the // at the start of the line and fill it in):
+   // { name: "Sarah M.", place: "Johns Creek, GA", source: "Nextdoor", text: "..." },
    ------------------------------------------------------------------ */
-window.GF_REVIEWS = [
-  // { quote: "Client's words here.", name: "First name L.", place: "Johns Creek", vehicle: "Ford F-150", source: "Google" },
+var REVIEWS = [
 ];
